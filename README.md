@@ -6,7 +6,7 @@ Mac using full Xcode 26 or later. Command Line Tools alone are insufficient.
 Check [Mac and monitor support](https://github.com/IamMikeHelsel/Ypsi-Display/blob/testing/docs/compatibility.md)
 before installing. You need macOS 26 or later.
 
-**Before installing**, read the [EULA and hardware risks](https://github.com/IamMikeHelsel/Ypsi-Display/blob/source-1.1.0-preview.2/EULA.txt).
+**Before installing**, read the [EULA and hardware risks](https://github.com/IamMikeHelsel/Ypsi-Display/blob/source-1.1.0-preview.4/EULA.txt).
 Ypsi can help you operate hardware at its limits or outside the manufacturer’s
 recommended settings. Physical changes can persist after quitting and can damage
 equipment. The EULA and MIT license are also available offline in Settings.

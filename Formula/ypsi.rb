@@ -1,9 +1,9 @@
 class Ypsi < Formula
   desc "Mac display controls, saved setups and temporary HiDPI desktops"
-  homepage "https://github.com/IamMikeHelsel/Ypsi-Display"
-  url "https://github.com/IamMikeHelsel/Ypsi-Display/archive/refs/tags/source-1.1.0-preview.2.tar.gz"
-  version "1.1.0-preview.2"
-  sha256 "3767b358c299de47ba2a24ded1dbcb4c4f8aa48bc51b9f0ac9a125ad3f0b3dec"
+  homepage "https://ypsi.lab44.dev/"
+  url "https://github.com/IamMikeHelsel/Ypsi-Display/archive/refs/tags/source-1.1.0-preview.4.tar.gz"
+  version "1.1.0-preview.4"
+  sha256 "fd6ec53f5f7bea28931c11d088a109471bace79f0ad5f2b3c14d467898c01564"
   license "MIT"
 
   depends_on xcode: ["26.0", :build]
@@ -39,7 +39,7 @@ class Ypsi < Formula
       It uses separate preferences from the official Developer ID build.
       Hardware settings can persist and may damage equipment outside OEM limits.
       Read the EULA in Settings or at
-      https://github.com/IamMikeHelsel/Ypsi-Display/blob/source-1.1.0-preview.2/EULA.txt
+      https://github.com/IamMikeHelsel/Ypsi-Display/blob/source-1.1.0-preview.4/EULA.txt
     EOS
   end
 
