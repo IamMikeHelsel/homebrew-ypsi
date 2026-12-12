@@ -1,9 +1,9 @@
 class Ypsi < Formula
   desc "Mac display controls, saved setups and temporary HiDPI desktops"
   homepage "https://github.com/IamMikeHelsel/Ypsi-Display"
-  url "https://github.com/IamMikeHelsel/Ypsi-Display/archive/refs/tags/source-1.1.0-preview.1.tar.gz"
-  version "1.1.0-preview.1"
-  sha256 "2224e365e4a5eb46fbeb3ac0e4a5bed8eb0038938f3e534e03c506081f7d13e2"
+  url "https://github.com/IamMikeHelsel/Ypsi-Display/archive/refs/tags/source-1.1.0-preview.2.tar.gz"
+  version "1.1.0-preview.2"
+  sha256 "3767b358c299de47ba2a24ded1dbcb4c4f8aa48bc51b9f0ac9a125ad3f0b3dec"
   license "MIT"
 
   depends_on xcode: ["26.0", :build]
@@ -37,6 +37,9 @@ class Ypsi < Formula
       This developer preview is built locally with Xcode and signed ad hoc.
       It is not notarized. The app stays in #{opt_libexec}.
       It uses separate preferences from the official Developer ID build.
+      Hardware settings can persist and may damage equipment outside OEM limits.
+      Read the EULA in Settings or at
+      https://github.com/IamMikeHelsel/Ypsi-Display/blob/source-1.1.0-preview.2/EULA.txt
     EOS
   end
 
@@ -44,6 +47,8 @@ class Ypsi < Formula
     app = libexec/"Ypsi.app"
     assert_path_exists app/"Contents/MacOS/Ypsi"
     assert_path_exists app/"Contents/Resources/PrivacyInfo.xcprivacy"
+    assert_match "HARDWARE RISK NOTICE", (app/"Contents/Resources/EULA.txt").read
+    assert_match "Permission is hereby granted", (app/"Contents/Resources/LICENSE").read
     system "/bin/sh", "-n", bin/"ypsi"
     system "/usr/bin/codesign", "--verify", "--deep", "--strict", app
     assert_equal "dev.lab44.ypsi.Local",
